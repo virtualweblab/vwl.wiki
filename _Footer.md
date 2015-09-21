@@ -1,0 +1,1 @@
+<span class="copyright">Copyright &copy; Your Website 2015</span>
