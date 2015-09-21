@@ -1,1 +1,1 @@
-<span class="copyright">Copyright &copy; Your Website 2015</span>
+<span class="copyright">Copyright &copy; vwl project 2015</span>
